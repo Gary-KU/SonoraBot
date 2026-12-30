@@ -1,21 +1,20 @@
-# 声屿 · SonoraBot
+# SonoraBot
 
-一台双 ESP32 桌面机器人音响，搭配圆形触摸屏、双麦克风与可按压旋钮。
+A dual-ESP32 desktop speaker with a round touchscreen, two microphones and a push-button rotary encoder.
 
-## 整机装配图
+## Assembly
 
-![声屿桌面音响 E2 三维装配模型，前方为圆形屏幕，顶部为旋钮](images/assembly.png)
+![Assembled SonoraBot with its round front display and top-mounted volume knob](images/assembly.png)
 
-## 爆炸图
+## Exploded view
 
-![E2 装配分解视图，展示前后外壳、屏幕、喇叭与内部板件的位置关系](images/exploded.png)
+![Exploded view showing the enclosure halves, display, speakers and internal electronics](images/exploded.png)
 
-## 工程文件
+## Project files
 
-- [交互式装配模型（下载后用浏览器打开）](C1-E2/C1-E2.html)
-- [SolidWorks 工程](C1-E2/SolidWorks) 与 [3D 打印件](C1-E2/STL)
-- [嘉立创 EDA 工程](C1-E3/JLCEDA) 与 [KiCad 工程](C1-E3/KiCad)
-- [元器件与外设采购表](C1-E3/C1-E3-精简采购表.xlsx)
-- [电路变更、待机设计和验证记录](C1-E3/打开与变更.md)
+| Directory | Contents |
+| --- | --- |
+| [Mechanical](Mechanical) | [Interactive assembly](Mechanical/C1-E2.html) (download and open in a browser), [SolidWorks assembly and parts](Mechanical/SolidWorks), [printable STL files](Mechanical/STL) |
+| [Electronics](Electronics) | [EasyEDA Pro project](Electronics/JLCEDA), [KiCad projects](Electronics/KiCad), [parts and purchasing spreadsheet](Electronics/C1-E3-精简采购表.xlsx), [design notes](Electronics/打开与变更.md) |
 
-当前采用 E2 机械结构与 E3 电路设计。设计目标为播放时支持语音交互，停播后保留 5 分钟语音唤醒，随后通过旋钮按键恢复。固件与整机实测待完成。
+The current build pairs the E2 enclosure with E3 electronics. Voice interaction during playback and a five-minute voice wake window after playback stops are firmware goals. After that window, pressing the knob wakes the speaker. Firmware implementation and assembled hardware testing are pending.
