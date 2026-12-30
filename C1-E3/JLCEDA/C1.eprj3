@@ -1,0 +1,103 @@
+{
+  "name": "C1",
+  "owner_uuid": "05492516a3f65f0505492516a3f65f05",
+  "creator_uuid": "05492516a3f65f0505492516a3f65f05",
+  "created_at": "2026-12-30 11:47:27",
+  "updated_at": "2026-12-30 11:47:27",
+  "modifier_uuid": "05492516a3f65f0505492516a3f65f05",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 2,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "6d55840530445e4d": {
+        "uuid": "6d55840530445e4d",
+        "title": "Main",
+        "zIndex": 1
+      },
+      "6e81693cbf875d74": {
+        "uuid": "6e81693cbf875d74",
+        "title": "Power",
+        "zIndex": 2
+      }
+    },
+    "schematics": {
+      "ac654ab691305f67": {
+        "uuid": "ac654ab691305f67",
+        "name": "Main",
+        "board": "6d55840530445e4d",
+        "source": "",
+        "version": "1798602447962",
+        "updateTime": 1798602447962
+      },
+      "4fcc957a38d0507a": {
+        "uuid": "4fcc957a38d0507a",
+        "name": "Power",
+        "board": "6e81693cbf875d74",
+        "source": "",
+        "version": "1798602447962",
+        "updateTime": 1798602447962
+      }
+    },
+    "sheets": {
+      "d94d751cbdcf5a40": {
+        "uuid": "d94d751cbdcf5a40",
+        "title": "Main",
+        "schematic_uuid": "ac654ab691305f67",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798602447707",
+        "updateTime": 1798602447707
+      },
+      "61f09374ff6755a3": {
+        "uuid": "61f09374ff6755a3",
+        "title": "Power",
+        "schematic_uuid": "4fcc957a38d0507a",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798602447775",
+        "updateTime": 1798602447775
+      }
+    },
+    "pcbs": {
+      "8dbbe00959db50e1": {
+        "uuid": "8dbbe00959db50e1",
+        "title": "Main",
+        "board": "6d55840530445e4d",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798602481231",
+        "updateTime": 1798602481231
+      },
+      "62359cc6b4d15d70": {
+        "uuid": "62359cc6b4d15d70",
+        "title": "Power",
+        "board": "6e81693cbf875d74",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798602468038",
+        "updateTime": 1798602468038
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "05492516a3f65f0505492516a3f65f05"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}

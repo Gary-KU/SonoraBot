@@ -1,0 +1,13 @@
+{
+  "name": "Power",
+  "components": 36,
+  "padCount": 144,
+  "nets": 26,
+  "viaCount": 79,
+  "tracks": 216,
+  "poured": 6,
+  "dr": [],
+  "method": "Offline reopen, eda.pcb_Drc.check(true,false,true)",
+  "verified_schematic_pin_nets": 137,
+  "pcb_sha256": "edabfda7b51f851c5a2b1b18a3349c46796cab87777efccb15db5ee203b0132e"
+}

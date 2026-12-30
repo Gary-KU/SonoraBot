@@ -1,0 +1,13 @@
+{
+  "name": "Main",
+  "components": 61,
+  "padCount": 297,
+  "nets": 59,
+  "viaCount": 125,
+  "tracks": 386,
+  "poured": 6,
+  "dr": [],
+  "method": "Offline reopen, eda.pcb_Drc.check(true,false,true)",
+  "verified_schematic_pin_nets": 261,
+  "pcb_sha256": "245066cb231ca82c8fb77d85ffd19297b89dce444d76bd9cc7f0968f7ad1c2b2"
+}
