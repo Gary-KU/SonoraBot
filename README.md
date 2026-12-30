@@ -2,6 +2,16 @@
 
 一台双 ESP32 桌面机器人音响，搭配圆形触摸屏、双麦克风与可按压旋钮。
 
+## 整机装配图
+
+![声屿桌面音响 E2 三维装配模型，前方为圆形屏幕，顶部为旋钮](images/assembly.png)
+
+## 爆炸图
+
+![E2 装配分解视图，展示前后外壳、屏幕、喇叭与内部板件的位置关系](images/exploded.png)
+
+## 工程文件
+
 - [交互式装配模型（下载后用浏览器打开）](C1-E2/C1-E2.html)
 - [SolidWorks 工程](C1-E2/SolidWorks) 与 [3D 打印件](C1-E2/STL)
 - [嘉立创 EDA 工程](C1-E3/JLCEDA) 与 [KiCad 工程](C1-E3/KiCad)
