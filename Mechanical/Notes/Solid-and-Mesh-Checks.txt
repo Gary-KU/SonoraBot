@@ -1,0 +1,22 @@
+01-Front-Shell-with-Display-Adapter-Seat.stl True True 29248.811
+02-Rear-Shell.stl True True 27798.947
+10-Encoder-Knob.stl True True 1697.641
+13-Base.stl True True 5284.205
+14-Display-Bezel.stl True True 828.717
+15-Left-Rear-Partition.stl True True 4160.942
+16-Left-Speaker-Mount.stl True True 673.53
+17-Right-Rear-Partition-with-Cable-Clearance.stl True True 4182.571
+18-Right-Speaker-Mount.stl True True 673.53
+19-Left-Guide-Rail.stl True True 3983.022
+20-Right-Guide-Rail.stl True True 3983.022
+21-Battery-Tray.stl True True 2965.184
+28-Lower-Crossmember-and-USB-Support.stl True True 4271.356
+35-Left-Mic-Retainer.stl True True 290.673
+39-Right-Mic-Retainer.stl True True 290.673
+43-Mute-Switch-Retainer.stl True True 493.797
+44-Left-Front-Acoustic-Partition.stl True True 5167.61
+45-Right-Front-Partition-with-Cable-Clearance.stl True True 5197.839
+60-D18-Retaining-Bar.stl True True 336.509
+STEP 224 224 240685.97763023037
+1 100771.20062288338
+2 101568.22999776847
